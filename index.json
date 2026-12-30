@@ -1,0 +1,129 @@
+[
+  {
+    "id": "SillyTavern-MemoryBooks",
+    "type": "extension",
+    "name": "Memory Books",
+    "description": "Create, organize and recall chat memories through SillyTavern lorebooks.",
+    "url": "https://github.com/aikohanasaki/SillyTavern-MemoryBooks"
+  },
+  {
+    "id": "RPG-Diary",
+    "type": "extension",
+    "name": "RPG Diary & Memory",
+    "description": "Keep a roleplay chronicle with character dossiers, diary entries, people, events and locations.",
+    "url": "https://github.com/tavern-rpg-suite/RPG-Diary"
+  },
+  {
+    "id": "SillyTavern-Timelines",
+    "type": "extension",
+    "name": "Timelines",
+    "description": "Navigate chat histories as a timeline and branch conversations from earlier points.",
+    "url": "https://github.com/SillyTavern/SillyTavern-Timelines"
+  },
+  {
+    "id": "SillyTavern-WorldInfo-Recommender",
+    "type": "extension",
+    "name": "World Info Recommender",
+    "description": "Use an LLM connection profile to help manage and recommend lorebook entries from chat context.",
+    "url": "https://github.com/bmen25124/SillyTavern-WorldInfo-Recommender"
+  },
+  {
+    "id": "SillyTavern-WTracker",
+    "type": "extension",
+    "name": "WTracker",
+    "description": "Track structured roleplay state such as location, time and other custom variables.",
+    "url": "https://github.com/bmen25124/SillyTavern-WTracker"
+  },
+  {
+    "id": "SillyTavern-WI-FunctionCall",
+    "type": "extension",
+    "name": "World Info Function Call",
+    "description": "Let compatible models request lorebook entries on demand through function calling.",
+    "url": "https://github.com/Culpeo/SillyTavern-WI-FunctionCall",
+    "tool": true
+  },
+  {
+    "id": "SillyTavern-WorldInfoInfo",
+    "type": "extension",
+    "name": "World Info Info",
+    "description": "Show which World Info entries were active for the last generated message.",
+    "url": "https://github.com/aikohanasaki/SillyTavern-WorldInfoInfo"
+  },
+  {
+    "id": "SillyTavern-WorldInfoLocks",
+    "type": "extension",
+    "name": "World Info Locks",
+    "description": "Save and lock World Info presets to characters and individual chats.",
+    "url": "https://github.com/aikohanasaki/SillyTavern-WorldInfoLocks"
+  },
+  {
+    "id": "SillyTavern-LorebookOrdering",
+    "type": "extension",
+    "name": "Lorebook Ordering",
+    "description": "Control lorebook activation priority and budget, including character-specific overrides.",
+    "url": "https://github.com/aikohanasaki/SillyTavern-LorebookOrdering"
+  },
+  {
+    "id": "Extension-Audio",
+    "type": "extension",
+    "name": "Dynamic Audio",
+    "description": "Play background music and ambient sounds in chats.",
+    "url": "https://github.com/SillyTavern/Extension-Audio"
+  },
+  {
+    "id": "Extension-PromptInspector",
+    "type": "extension",
+    "name": "Prompt Inspector",
+    "description": "Inspect and edit the prompt before it is sent to the model.",
+    "url": "https://github.com/SillyTavern/Extension-PromptInspector"
+  },
+  {
+    "id": "Extension-Notebook",
+    "type": "extension",
+    "name": "Notebook",
+    "description": "Keep formatted notes inside SillyTavern.",
+    "url": "https://github.com/SillyTavern/Extension-Notebook"
+  },
+  {
+    "id": "st-stepped-thinking",
+    "type": "extension",
+    "name": "Stepped Thinking",
+    "description": "Chain a preparatory model generation before the normal response; can increase latency and token use.",
+    "url": "https://github.com/cierru/st-stepped-thinking"
+  },
+  {
+    "id": "SillyTavern-MessageInteractivity",
+    "type": "extension",
+    "name": "Message Interactivity",
+    "description": "Add message macros for text input, confirmations and other interactive prompts.",
+    "url": "https://github.com/LenAnderson/SillyTavern-MessageInteractivity"
+  },
+  {
+    "id": "RPG-Map-Locations-Engine",
+    "type": "extension",
+    "name": "RPG Map & Locations Engine",
+    "description": "Manage world maps, locations, buildings and exploration information for roleplay.",
+    "url": "https://github.com/tavern-rpg-suite/RPG-Map-Locations-Engine"
+  },
+  {
+    "id": "RPG-Scene-Card",
+    "type": "extension",
+    "name": "RPG Scene Card",
+    "description": "Display a scene card with date, time, location, weather and present characters, using a separate model.",
+    "url": "https://github.com/tavern-rpg-suite/RPG-Scene-Card"
+  },
+  {
+    "id": "RPG-Vitals",
+    "type": "extension",
+    "name": "RPG Vitals",
+    "description": "Track health, effects and combat-related state and provide it to the model.",
+    "url": "https://github.com/tavern-rpg-suite/RPG-Vitals"
+  },
+  {
+    "id": "RPG-Status-Bar-Bonds",
+    "type": "extension",
+    "name": "RPG Status Bar + Bonds",
+    "description": "Track character stats, relationships, trust, attraction and other roleplay state.",
+    "url": "https://github.com/tavern-rpg-suite/RPG-Status-Bar-Bonds"
+  }
+]
